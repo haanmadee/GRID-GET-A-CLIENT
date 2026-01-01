@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Minimalist Transparent Card</title>
+    <style>
+        /* --- RESET & SETUP --- */
+        * { box-sizing: border-box; margin: 0; padding: 0; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+
+        /* Background Body Dibuat TRANSPARAN agar menyatu dengan background Lynk.id */
+        body {
+            background-color: transparent; 
+            display: flex;
+            justify-content: center;
+            padding: 10px; /* Padding tipis saja */
+            width: 100%;
+        }
+
+        .wrapper {
+            width: 100%;
+            /* Lebar maksimal dimaksimalkan agar pas di HP */
+            max-width: 100%; 
+        }
+
+        .product-grid {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+            width: 100%;
+        }
+
+        /* --- STYLE KARTU --- */
+        .product-card {
+            display: flex;
+            flex-direction: column; /* Susunan vertikal: Judul di atas, Isi di bawah */
+            background: #ffffff;    /* Warna kartu tetap putih agar konten terbaca */
+            border-radius: 16px;
+            padding: 20px;
+            /* Shadow super halus & border tipis */
+            box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+            border: 1px solid rgba(0,0,0,0.03); 
+            text-decoration: none;
+            position: relative;
+            transition: transform 0.2s ease;
+        }
+
+        .product-card:active {
+            transform: scale(0.98); /* Efek klik sedikit */
+        }
+
+        /* --- JUDUL (BAGIAN ATAS) --- */
+        .card-header {
+            width: 100%;
+            margin-bottom: 15px; /* Jarak antara judul dan konten bawah */
+        }
+
+        .product-name {
+            font-size: 1rem;
+            font-weight: 700;
+            color: #18375d; /* Navy */
+            line-height: 1.3;
+        }
+
+        /* --- KONTEN BAWAH (SPLIT 2 KOLOM) --- */
+        .card-body {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-end; /* Ratakan elemen ke bawah */
+        }
+
+        /* KOLOM KIRI: Harga & Tombol */
+        .left-column {
+            flex: 1;
+            padding-right: 10px;
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        .price-container {
+            display: flex;
+            flex-direction: column;
+            gap: 2px;
+        }
+
+        .original-price {
+            font-size: 0.7rem; /* Diperkecil lagi */
+            color: #999;
+            text-decoration: line-through;
+        }
+
+        .discount-price {
+            font-size: 0.95rem; /* Ukuran pas supaya tidak turun baris */
+            color: #333;
+            font-weight: 700;
+            white-space: nowrap; /* Mencegah harga turun baris */
+        }
+
+        .btn-minimal {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: 8px 20px;
+            background-color: #18375d; /* Navy */
+            color: #ffffff;
+            text-decoration: none;
+            font-size: 0.8rem;
+            font-weight: 600;
+            border-radius: 8px;
+            width: fit-content;
+        }
+
+        /* KOLOM KANAN: Gambar */
+        .right-column {
+            flex-shrink: 0;
+        }
+
+        .card-image-wrapper {
+            width: 85px;
+            height: 85px;
+            background: #f4f4f4;
+            border-radius: 12px;
+            overflow: hidden;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .card-image {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="wrapper">
+        <div class="product-grid">
+            
+            <div class="product-card">
+                <div class="card-header">
+                    <div class="product-name">How To Get a Client Course</div>
+                </div>
+
+                <div class="card-body">
+                    <div class="left-column">
+                        <div class="price-container">
+                            <span class="original-price">Rp 79.000</span>
+                            <span class="discount-price">Rp 34.900</span>
+                        </div>
+                        <a href="https://lynk.id/ajengwahys/lnkm8y8dp036" target="_blank" class="btn-minimal">Detail</a>
+                    </div>
+
+                    <div class="right-column">
+                        <div class="card-image-wrapper">
+                            <img src="https://cdn.lynkid.my.id/draft-products/01-01-2026/1767280540815_8154140.png" alt="Produk" class="card-image">
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+</body>
+</html>
